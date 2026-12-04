@@ -7,7 +7,7 @@
 - ⚡ **[cuda-gemm-demo](https://github.com/MatteoArrigo/cuda-gemm-demo):** transformer kernels from scratch in CUDA C++,
   inline PTX and CuTe: Tensor Core GEMM with a TMA + warp-specialized mainloop (within 1.5 % of CUTLASS), fused
   attention, paged-KV decode, W4A16 GEMV, NCCL tensor parallelism. Every number profiled with Nsight Compute.
-- 🎓 Double M.Sc. in High Performance Computing (EUMaster4HPC), Politecnico di Milano, 110/110 cum laude.
+- 🎓 Double M.Sc. in High Performance Computing (EUMaster4HPC), Politecnico di Milano & University of Luxembourg, 110/110 cum laude.
 - Italian and 🇺🇸 U.S. citizen · available immediately · open to relocate · [LinkedIn](https://www.linkedin.com/in/matteoarrigo/)
 
 **Tools:** CUDA · PTX · HIP/ROCm · CUTLASS/CuTe · NCCL · MPI · Nsight Compute/Systems · C++ · Fortran · Python · Slurm
